@@ -1,0 +1,9 @@
+Server Credentials.txt
+config.php
+uploads/*
+!uploads/.gitkeep
+Week1/
+Week2/
+Week3/
+Week4/
+Week5/
