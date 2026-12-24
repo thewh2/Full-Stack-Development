@@ -1,4 +1,5 @@
 <?php
+require 'auth_check.php';
 require __DIR__ . '/connect.php';
 
 $levels = $pdo->query('SELECT level_id, level_name FROM levels ORDER BY level_id')->fetchAll();
@@ -117,6 +118,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <a href="index.php">Home</a>
             <a href="index.php#courses">Courses</a>
             <a href="add.php">Add Course</a>
+            <a href="logout.php">Logout</a>
         </nav>
     </header>
 

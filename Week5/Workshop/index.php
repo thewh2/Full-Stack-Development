@@ -1,4 +1,5 @@
 <?php
+require 'session_config.php';
 require __DIR__ . '/connect.php';
 require_once __DIR__ . '/functions.php';
 
@@ -76,6 +77,12 @@ $rows = $stmt->fetchAll();
             <a href="#resources">Resources</a>
             <a href="#media">Media</a>
             <a href="#about">About</a>
+            <?php if (isset($_SESSION['user_id'])): ?>
+                <a href="logout.php">Logout</a>
+            <?php else: ?>
+                <a href="login.php">Login</a>
+                <a href="register.php">Register</a>
+            <?php endif; ?>
         </nav>
     </header>
 
